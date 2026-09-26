@@ -1,0 +1,102 @@
+:root {
+    --main-yellow: #FFF700;
+    --dark-purple:#320a66;
+    --vibrant-orange:#ff9800;
+    --darker-purple:#1a0536;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(./assets/fonts/Montserrat/static/Montserrat-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Work Sans";
+    src: url(./assets/fonts/Work_Sans/static/WorkSans-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Lavishly Yours";
+    src: url(./assets/fonts/Lavishly_Yours/LavishlyYours-Regular.ttf);
+}
+
+body {
+    font-family: 'Work Sans', sans-serif;
+    background-color: var(--darker-purple);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Navigation Styles */
+
+nav {
+    margin:0;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding:10px 20px;
+    background-color: var(--dark-purple);
+}
+
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.logo {
+    font-family: 'Lavishly Yours', cursive;
+    font-size:30px;
+    font-weight:bold;
+    text-decoration:none;
+    color:var(--main-yellow);
+    text-shadow: 
+    0 0 5px #FFF700, 
+    0 0 10px #320a66,
+    0 0 20px #1a0536,
+    0 0 40px #1a0536,
+    0 0 80px #1a0536;
+}
+
+.logo:hover {
+  color: #ffd208;
+  transform: scale(1.05);
+}
+
+.nav-a {
+    color:azure;
+    text-decoration:none;
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+.nav-a:hover {
+  color: rgb(199, 179, 255);
+  transform: scale(1.05);
+}
+
+.cta-button {
+    background-color: var(--darker-purple);
+    padding: 10px 20px;
+    color: var(--vibrant-orange);
+    border-radius: 10px;
+    text-decoration:none;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+}
+
+/* Hero section styles */
+
+.hero {
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
